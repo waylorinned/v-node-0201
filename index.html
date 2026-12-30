@@ -2,21 +2,20 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>02.01.2027 // NODE_0</title>
+  <title>02.01.2027</title>
   <style>
-    body { background: #050505; color: #00ff66; font-family: monospace; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; margin: 0; text-align: center; padding: 20px; }
-    .glitch { font-size: 22px; letter-spacing: 3px; animation: blink 1.5s infinite; }
-    .sub { color: #555; margin-top: 15px; font-size: 13px; max-width: 500px; }
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+    body { background: #000; color: #0f0; font-family: monospace; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    #term { border: 1px solid #0f0; padding: 20px; max-width: 420px; width: 90%; }
+    input { background: #000; border: none; border-bottom: 1px solid #0f0; color: #0f0; font-family: monospace; outline: none; width: 100%; margin-top: 10px; }
   </style>
 </head>
 <body>
-  <div class="glitch">CONNECTION REFUSED</div>
-  <div class="sub">Браузер здесь слеп. Используй терминал. Ищи источник в коде и на вершине списка.</div>
-
-  <!-- FAKE_PORT: 8080 | STATUS: DEAD -->
-  <!-- HINT_1: Вершина списка хранит два числа. Первое в квадрате под корнем, второе удвоено. Вычти год Сомертона (две последние цифры). -->
-  <!-- NEXT_LAYER: /engine.js -->
-  <script src="/engine.js"></script>
+  <div id="term">
+    <div>NODE_0 // 02.01.2027</div>
+    <div style="color:#444; font-size:12px; margin-top:8px;">Тот, кто ищет, смотрит глубже поверхности.</div>
+    <input type="text" id="cmd" placeholder="> _" autocomplete="off">
+    <div id="out" style="margin-top:10px; font-size:12px; color:#888; word-break: break-all;"></div>
+  </div>
+  <script src="/core.js"></script>
 </body>
 </html>
